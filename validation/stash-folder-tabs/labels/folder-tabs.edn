@@ -1,0 +1,9 @@
+;; The owner's folder tabs gate, 2026-11-30: the League folder tab (tab list
+;; row 21) the owner opened by hand before saving each frame.
+{"frames/essence.png" :essence
+ "frames/fossil.png" :fossil
+ "frames/divination.png" :divination
+ "frames/catalyst.png" :catalyst
+ "frames/fragment.png" :fragment
+ "frames/oil.png" :oil
+ "frames/delirium.png" :delirium}

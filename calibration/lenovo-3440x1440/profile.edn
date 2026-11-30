@@ -242,6 +242,26 @@
   :click/row0-y      148.5
   :click/pitch       31.5}
 
+ ;; The League folder (tab list row 21) and its seven tabs, measured 2026-11-30
+ ;; (docs/plans/2026-11-29-stash-folder-tabs.md). Click boxes are the owner's.
+ ;; The open tab's colour frames its content; the frame's bottom border is rows
+ ;; y 1069..1072, uniform along x 243..643, and only its hue differs by tab (s
+ ;; and v are the same for all seven). The strip is the two brightest rows,
+ ;; 1070..1071; each :hsv is its mean in the saved folder-frame PNGs. The
+ ;; closest pair is essence/fossil at 15 apart, so max-distance is half that.
+ ;; Fossil's hue is 0, at the wrap: every pixel read 0, but a mix of 0 and 179
+ ;; would average to 90.
+ :stash/folder-tabs
+ {:frame/rect         [243 1070 400 2]
+  :frame/max-distance 7.5
+  :tabs {:essence    {:click [102 190 77 24] :hsv [15.0 127.0 213.5]}
+         :fossil     {:click [207 190 76 24] :hsv [0.0 127.0 213.5]}
+         :divination {:click [310 190 77 24] :hsv [157.0 127.0 213.5]}
+         :catalyst   {:click [415 190 68 24] :hsv [135.0 127.0 213.5]}
+         :fragment   {:click [510 190 78 24] :hsv [108.0 127.0 213.5]}
+         :oil        {:click [614 190 78 24] :hsv [60.0 127.0 213.5]}
+         :delirium   {:click [720 190 68 24] :hsv [33.0 127.0 213.5]}}}
+
  ;; Shop 2: the Faustus shop's tab list, the stash tab-list widget pinned beside the
  ;; Merchant panel, 16 rows (v1 shop/tabs.clj shop-tab-menu, measured 2026-07-21: strip
  ;; (888,178) 32x504, the stash pointer template; pointer y 185, 343 and 658 on rows 0,

@@ -1,0 +1,15 @@
+{:manifest/set :stash-folder-tabs
+ :manifest/source "Owner live capture, folder tabs gate, 2026-11-30 (:stash/read-folder-frame {:save-frame? true}); not transcribed from v1"
+ :manifest/note "The League stash folder's seven tabs, each frame saved with that tab open. Screen-sized (3440x1440), black outside the captured discovery strip x 243..642, y 1055..1084, which holds the content frame's bottom border (rows 1069..1072) above and below. The profile's :stash/folder-tabs strip, [243 1070 400 2], lies inside it."
+ :manifest/roles
+ {:frame/raw "Recorded game screen frame or crop (PNG), input to a vision stage."
+  :label/ground-truth "folder-tabs.edn: {\"frames/<file>\" folder-tab-key}, the tab open when the frame was saved."}
+ :manifest/files
+ [{:file "frames/essence.png" :role :frame/raw}
+  {:file "frames/fossil.png" :role :frame/raw}
+  {:file "frames/divination.png" :role :frame/raw}
+  {:file "frames/catalyst.png" :role :frame/raw}
+  {:file "frames/fragment.png" :role :frame/raw}
+  {:file "frames/oil.png" :role :frame/raw}
+  {:file "frames/delirium.png" :role :frame/raw}
+  {:file "labels/folder-tabs.edn" :role :label/ground-truth}]}
