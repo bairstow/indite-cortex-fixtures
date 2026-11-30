@@ -1,0 +1,26 @@
+;; Craft C9b: the currency tab's stack counts, read for the craft's stock
+;; (v2 docs/superpowers/specs/2026-11-30-craft-c9b-tab-counts-design.md). Measured
+;; 2026-11-30 on validation/craft/frames/currency-tab-330.png (3.30, the game font).
+;; Each count band is its currency's :craft/positions box moved by (-4, -1), 48x21:
+;; the digits sit in the box's top-left, with old-style figures (6 and 8 rise, 3 5 7 9
+;; descend). The read is grey, x4 cubic, a fixed threshold of 200 (Otsu joins "73"
+;; through the Orb of Scouring's white art), glyphs whose top is at most 26 px into the
+;; band at x4 (the art sits lower), refuse mode, and the atlas digit-atlas-stack/ cut
+;; from this frame; leading glyphs scoring at least 0.8 make the number, and a lower one
+;; ends it (art to the right of the digits scores 0.10-0.11). Read over every
+;; count on the frame, 26 boxes, it gives each box's count. A box whose band reads no
+;; digits is empty when its 50x50 box's mean V is under :empty-v: empty slots measure
+;; 9.7-20.6, filled ones 62.7-95.4.
+{:atlas "digit-atlas-stack/"
+ :scale 4.0
+ :seg {:threshold 200 :max-top 26 :min-score 0.8 :min-h 45 :max-h 66 :max-aspect 0.95
+       :min-area 300 :merged "refuse" :caret-w 1}
+ :empty-v 40
+ :counts {:orb-of-transmutation [83 342 48 21]
+          :orb-of-alteration    [160 342 48 21]
+          :orb-of-augmentation  [238 341 48 21]
+          :regal-orb            [236 419 48 21]
+          :orb-of-annulment     [376 421 48 21]
+          :exalted-orb          [450 419 48 21]
+          :orb-of-alchemy       [552 341 48 21]
+          :orb-of-scouring      [585 510 48 21]}}
