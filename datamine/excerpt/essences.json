@@ -1,0 +1,70 @@
+{
+  "Metadata/Items/Currency/CurrencyEssenceHatred1": {
+    "item_level_restriction": 35,
+    "level": 1,
+    "mods": {
+      "Amulet": "ColdDamagePercentEssence1",
+      "Belt": "ColdResist1",
+      "Body Armour": "ColdResist1",
+      "Boots": "ColdResist1",
+      "Bow": "LocalAddedColdDamageTwoHand1",
+      "Claw": "LocalAddedColdDamage1",
+      "Dagger": "LocalAddedColdDamage1",
+      "Gloves": "ColdResist1",
+      "Helmet": "ColdResist1",
+      "One Hand Axe": "LocalAddedColdDamage1",
+      "One Hand Mace": "LocalAddedColdDamage1",
+      "One Hand Sword": "LocalAddedColdDamage1",
+      "Quiver": "ColdResist1",
+      "Ring": "ColdDamagePercentEssence1",
+      "Sceptre": "LocalAddedColdDamage1",
+      "Shield": "ColdResist1",
+      "Staff": "LocalAddedColdDamageTwoHand1",
+      "Thrusting One Hand Sword": "LocalAddedColdDamage1",
+      "Two Hand Axe": "LocalAddedColdDamageTwoHand1",
+      "Two Hand Mace": "LocalAddedColdDamageTwoHand1",
+      "Two Hand Sword": "LocalAddedColdDamageTwoHand1",
+      "Wand": "LocalAddedColdDamage1"
+    },
+    "name": "Whispering Essence of Hatred",
+    "spawn_level_min": 1,
+    "type": {
+      "is_corruption_only": false,
+      "tier": 1
+    }
+  },
+  "Metadata/Items/Currency/CurrencyEssenceHatred7": {
+    "item_level_restriction": null,
+    "level": 7,
+    "mods": {
+      "Amulet": "ColdDamagePercentEssence7",
+      "Belt": "ColdResist8",
+      "Body Armour": "ColdResist8",
+      "Boots": "ColdResist8",
+      "Bow": "LocalAddedColdDamageTwoHandEssence7",
+      "Claw": "LocalAddedColdDamageEssence7",
+      "Dagger": "LocalAddedColdDamageEssence7",
+      "Gloves": "ColdResist8",
+      "Helmet": "ColdResist8",
+      "One Hand Axe": "LocalAddedColdDamageEssence7",
+      "One Hand Mace": "LocalAddedColdDamageEssence7",
+      "One Hand Sword": "LocalAddedColdDamageEssence7",
+      "Quiver": "ColdResist8",
+      "Ring": "ColdDamagePercentEssence7",
+      "Sceptre": "LocalAddedColdDamageEssence7",
+      "Shield": "ColdResist8",
+      "Staff": "LocalAddedColdDamageTwoHandEssence7",
+      "Thrusting One Hand Sword": "LocalAddedColdDamageEssence7",
+      "Two Hand Axe": "LocalAddedColdDamageTwoHandEssence7",
+      "Two Hand Mace": "LocalAddedColdDamageTwoHandEssence7",
+      "Two Hand Sword": "LocalAddedColdDamageTwoHandEssence7",
+      "Wand": "LocalAddedColdDamageEssence7"
+    },
+    "name": "Deafening Essence of Hatred",
+    "spawn_level_min": 0,
+    "type": {
+      "is_corruption_only": false,
+      "tier": 1
+    }
+  }
+}
