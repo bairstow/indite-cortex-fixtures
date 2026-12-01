@@ -2,7 +2,9 @@
 ;; labelled by eye 2026-11-30 (v2 craft C9b). :counts is the catalogue currencies'
 ;; (their bands in calibration/lenovo-3440x1440/craft-stock.edn); :bands is every
 ;; count on the frame as [x y w h] and its value, the catalogue's included; :empty
-;; is empty slots' 50x50 boxes (no count, a dim placeholder).
+;; is empty slots' 50x50 boxes (no count, a dim placeholder). :live is the owner's
+;; live frame of 2026-12-01 (C9b's manual check), labelled by the owner: its
+;; catalogue counts, the Regal Orb's 485 among them.
 {:frame "validation/craft/frames/currency-tab-330.png"
  :counts {:orb-of-transmutation 1153 :orb-of-alteration 456 :orb-of-augmentation 410 :regal-orb 20
           :orb-of-annulment 6 :exalted-orb 35 :orb-of-alchemy 368 :orb-of-scouring 73}
@@ -20,4 +22,7 @@
          {:rect [662 510 48 21] :value 26} {:rect [739 510 48 21] :value 14}
          {:rect [585 586 48 21] :value 126} {:rect [662 586 48 21] :value 137}]
  :empty [[240 253 50 50] [380 267 50 50] [457 267 50 50] [457 343 50 50]
-         [87 512 50 50] [87 587 50 50] [743 587 50 50]]}
+         [87 512 50 50] [87 587 50 50] [743 587 50 50]]
+ :live {:frame "validation/craft/frames/currency-tab-20261201.png"
+        :counts {:orb-of-transmutation 557 :orb-of-alteration 1834 :orb-of-augmentation 1112 :regal-orb 485
+                 :orb-of-annulment 16 :exalted-orb 197 :orb-of-alchemy 3090 :orb-of-scouring 524}}}

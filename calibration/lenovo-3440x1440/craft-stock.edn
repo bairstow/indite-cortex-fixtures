@@ -6,14 +6,16 @@
 ;; descend). The read is grey, x4 cubic, a fixed threshold of 200 (Otsu joins "73"
 ;; through the Orb of Scouring's white art), glyphs whose top is at most 26 px into the
 ;; band at x4 (the art sits lower), refuse mode, and the atlas digit-atlas-stack/ cut
-;; from this frame; leading glyphs scoring at least 0.8 make the number, and a lower one
-;; ends it (art to the right of the digits scores 0.10-0.11). Read over every
+;; from this frame; leading glyphs scoring at least 0.5 make the number, and a lower one
+;; ends it. Art to the right of the digits scores 0.10-0.19; real digits 0.78-1.0 (the
+;; Regal Orb's "5" of 485 over its face, 0.78, on the owner's live frame
+;; validation/craft/frames/currency-tab-20261201.png: 0.8 dropped it). Read over every
 ;; count on the frame, 26 boxes, it gives each box's count. A box whose band reads no
 ;; digits is empty when its 50x50 box's mean V is under :empty-v: empty slots measure
 ;; 9.7-20.6, filled ones 62.7-95.4.
 {:atlas "digit-atlas-stack/"
  :scale 4.0
- :seg {:threshold 200 :max-top 26 :min-score 0.8 :min-h 45 :max-h 66 :max-aspect 0.95
+ :seg {:threshold 200 :max-top 26 :min-score 0.5 :min-h 45 :max-h 66 :max-aspect 0.95
        :min-area 300 :merged "refuse" :caret-w 1}
  :empty-v 40
  :counts {:orb-of-transmutation [83 342 48 21]
