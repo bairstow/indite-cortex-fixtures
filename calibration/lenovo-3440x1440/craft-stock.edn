@@ -12,7 +12,9 @@
 ;; validation/craft/frames/currency-tab-20261201.png: 0.8 dropped it). Read over every
 ;; count on the frame, 26 boxes, it gives each box's count. A box whose band reads no
 ;; digits is empty when its 50x50 box's mean V is under :empty-v: empty slots measure
-;; 9.7-20.6, filled ones 62.7-95.4.
+;; 9.7-20.6, filled ones 62.7-95.4. Chaos, Divine and Fracturing (craft C8a, 2026-12-02)
+;; read right on validation/craft/frames/currency-tab-general-20261202.png. A box the
+;; stash search dims shows no count and reads 0, as an empty one does.
 {:atlas "digit-atlas-stack/"
  :scale 4.0
  :seg {:threshold 200 :max-top 26 :min-score 0.5 :min-h 45 :max-h 66 :max-aspect 0.95
@@ -25,4 +27,7 @@
           :orb-of-annulment     [376 421 48 21]
           :exalted-orb          [450 419 48 21]
           :orb-of-alchemy       [552 341 48 21]
-          :orb-of-scouring      [585 510 48 21]}}
+          :orb-of-scouring      [585 510 48 21]
+          :chaos-orb            [629 342 48 21]
+          :divine-orb           [374 343 48 21]
+          :fracturing-orb       [83 510 48 21]}}

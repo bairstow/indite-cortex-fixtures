@@ -4,10 +4,14 @@
 ;; count on the frame as [x y w h] and its value, the catalogue's included; :empty
 ;; is empty slots' 50x50 boxes (no count, a dim placeholder). :live is the owner's
 ;; live frame of 2026-12-01 (C9b's manual check), labelled by the owner: its
-;; catalogue counts, the Regal Orb's 485 among them.
+;; catalogue counts, the Regal Orb's 485 among them; the stash search dimmed the Chaos,
+;; Divine and Fracturing boxes there, so they read 0, as empty ones do. :general is the
+;; owner's other currency tab of 2026-12-02 (craft C8a), every box lit, its counts
+;; confirmed by the owner (its Orb of Augmentation box is empty).
 {:frame "validation/craft/frames/currency-tab-330.png"
  :counts {:orb-of-transmutation 1153 :orb-of-alteration 456 :orb-of-augmentation 410 :regal-orb 20
-          :orb-of-annulment 6 :exalted-orb 35 :orb-of-alchemy 368 :orb-of-scouring 73}
+          :orb-of-annulment 6 :exalted-orb 35 :orb-of-alchemy 368 :orb-of-scouring 73
+          :chaos-orb 162 :divine-orb 2 :fracturing-orb 0}
  :bands [{:rect [83 342 48 21] :value 1153} {:rect [160 342 48 21] :value 456}
          {:rect [238 341 48 21] :value 410} {:rect [236 419 48 21] :value 20}
          {:rect [376 421 48 21] :value 6} {:rect [450 419 48 21] :value 35}
@@ -25,4 +29,9 @@
          [87 512 50 50] [87 587 50 50] [743 587 50 50]]
  :live {:frame "validation/craft/frames/currency-tab-20261201.png"
         :counts {:orb-of-transmutation 557 :orb-of-alteration 1834 :orb-of-augmentation 1112 :regal-orb 485
-                 :orb-of-annulment 16 :exalted-orb 197 :orb-of-alchemy 3090 :orb-of-scouring 524}}}
+                 :orb-of-annulment 16 :exalted-orb 197 :orb-of-alchemy 3090 :orb-of-scouring 524
+                 :chaos-orb 0 :divine-orb 0 :fracturing-orb 0}}
+ :general {:frame "validation/craft/frames/currency-tab-general-20261202.png"
+           :counts {:orb-of-transmutation 120 :orb-of-alteration 373 :orb-of-augmentation 0 :regal-orb 35
+                    :orb-of-annulment 21 :exalted-orb 107 :orb-of-alchemy 548 :orb-of-scouring 191
+                    :chaos-orb 1696 :divine-orb 54 :fracturing-orb 3}}}
