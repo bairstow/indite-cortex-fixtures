@@ -304,8 +304,17 @@
  ;; border spans x 382-504, y 495-732; the box is 100x200 centred in it.
  ;; Per station since craft E2 (v2 docs/plans/2026-12-02-craft-e2-stations-transfer.md
  ;; decision 1, 2026-12-02): the boxes above sit under :currency, the old
- ;; :currency map renamed :items, unchanged. The :essence station's slot and
- ;; boxes come with craft E3's gate.
+ ;; :currency map renamed :items, unchanged. The :essence station (craft E3's gate,
+ ;; 2026-12-03) measured on validation/craft/frames/essence-tab-20261203.png (the
+ ;; owner's Essence tab, row 21 of the tab list, API tab 21): gallery/essence art at
+ ;; scale 0.80-0.84, centre crop, TM_CCOEFF_NORMED. Deafening 0.83-0.92 over next-best
+ ;; 0.78-0.85 (Shrieking 0.84-0.92, mostly 0.01-0.03 over the Deafening cell beside
+ ;; it); the corrupted four 0.70-0.79 over 0.31-0.44. The boxes are 50x50 on the grid
+ ;; those matches give: Deafening is each block's outer column (x 90 and 800), Shrieking
+ ;; beside it (156, 734), rows from y 288 every 65.27 px; the corrupted four at their own
+ ;; matches. The tier order shows in the tab: rows with fewer tiers lose their inner
+ ;; cells. Every box checked by eye. The slot's interior spans x 486-599, y 811-1041;
+ ;; the box is 100x200 centred in it.
  :craft/positions
  {:currency {:slot  [393 513 100 200]
              :items {:orb-of-transmutation [87 343 50 50]
@@ -315,7 +324,52 @@
                      :orb-of-annulment     [380 422 50 50]
                      :exalted-orb          [454 420 50 50]
                      :orb-of-alchemy       [556 342 50 50]
-                     :orb-of-scouring      [589 511 50 50]}}}
+                     :orb-of-scouring      [589 511 50 50]}}
+  :essence {:slot  [492 826 100 200]
+            :items {:shrieking-essence-of-anger     [131 589 50 50]
+                    :shrieking-essence-of-anguish   [709 394 50 50]
+                    :shrieking-essence-of-contempt  [131 328 50 50]
+                    :shrieking-essence-of-doubt     [131 981 50 50]
+                    :shrieking-essence-of-dread     [709 720 50 50]
+                    :shrieking-essence-of-envy      [709 589 50 50]
+                    :shrieking-essence-of-fear      [131 524 50 50]
+                    :shrieking-essence-of-greed     [131 263 50 50]
+                    :shrieking-essence-of-hatred    [131 394 50 50]
+                    :shrieking-essence-of-loathing  [709 263 50 50]
+                    :shrieking-essence-of-misery    [709 655 50 50]
+                    :shrieking-essence-of-rage      [131 785 50 50]
+                    :shrieking-essence-of-scorn     [709 524 50 50]
+                    :shrieking-essence-of-sorrow    [131 720 50 50]
+                    :shrieking-essence-of-spite     [709 459 50 50]
+                    :shrieking-essence-of-suffering [131 850 50 50]
+                    :shrieking-essence-of-torment   [131 655 50 50]
+                    :shrieking-essence-of-woe       [131 459 50 50]
+                    :shrieking-essence-of-wrath     [131 916 50 50]
+                    :shrieking-essence-of-zeal      [709 328 50 50]
+                    :deafening-essence-of-anger     [65 589 50 50]
+                    :deafening-essence-of-anguish   [775 394 50 50]
+                    :deafening-essence-of-contempt  [65 328 50 50]
+                    :deafening-essence-of-doubt     [65 981 50 50]
+                    :deafening-essence-of-dread     [775 720 50 50]
+                    :deafening-essence-of-envy      [775 589 50 50]
+                    :deafening-essence-of-fear      [65 524 50 50]
+                    :deafening-essence-of-greed     [65 263 50 50]
+                    :deafening-essence-of-hatred    [65 394 50 50]
+                    :deafening-essence-of-loathing  [775 263 50 50]
+                    :deafening-essence-of-misery    [775 655 50 50]
+                    :deafening-essence-of-rage      [65 785 50 50]
+                    :deafening-essence-of-scorn     [775 524 50 50]
+                    :deafening-essence-of-sorrow    [65 720 50 50]
+                    :deafening-essence-of-spite     [775 459 50 50]
+                    :deafening-essence-of-suffering [65 850 50 50]
+                    :deafening-essence-of-torment   [65 655 50 50]
+                    :deafening-essence-of-woe       [65 459 50 50]
+                    :deafening-essence-of-wrath     [65 916 50 50]
+                    :deafening-essence-of-zeal      [775 328 50 50]
+                    :essence-of-delirium            [773 921 50 50]
+                    :essence-of-horror              [774 853 50 50]
+                    :essence-of-hysteria            [775 985 50 50]
+                    :essence-of-insanity            [775 787 50 50]}}}
 
  ;; v1 window.clj click-position data for this monitor.
  :click-profile
