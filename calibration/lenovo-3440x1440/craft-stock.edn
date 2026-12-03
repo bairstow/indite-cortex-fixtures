@@ -14,7 +14,8 @@
 ;; digits is empty when its 50x50 box's mean V is under :empty-v: empty slots measure
 ;; 9.7-20.6, filled ones 62.7-95.4. Chaos, Divine and Fracturing (craft C8a, 2026-12-02)
 ;; read right on validation/craft/frames/currency-tab-general-20261202.png. A box the
-;; stash search dims shows no count and reads 0, as an empty one does.
+;; stash search dims shows no count and reads 0, as an empty one does. The other 15
+;; General-view currencies (craft C8b, 2026-12-03) read right on the same frame.
 {:atlas "digit-atlas-stack/"
  :scale 4.0
  :seg {:threshold 200 :max-top 26 :min-score 0.5 :min-h 45 :max-h 66 :max-aspect 0.95
@@ -30,4 +31,19 @@
           :orb-of-scouring      [585 510 48 21]
           :chaos-orb            [629 342 48 21]
           :divine-orb           [374 343 48 21]
-          :fracturing-orb       [83 510 48 21]}}
+          :fracturing-orb       [83 510 48 21]
+          :blacksmiths-whetstone [554 251 48 21]
+          :armourers-scrap       [629 251 48 21]
+          :glassblowers-bauble   [704 251 48 21]
+          :gemcutters-prism      [780 251 48 21]
+          :sacred-orb            [781 342 48 21]
+          :jewellers-orb         [629 419 48 21]
+          :orb-of-fusing         [704 420 48 21]
+          :chromatic-orb         [781 419 48 21]
+          :instilling-orb        [160 510 48 21]
+          :enkindling-orb        [236 510 48 21]
+          :ancient-orb           [160 586 48 21]
+          :orb-of-chance         [236 586 48 21]
+          :vaal-orb              [662 587 48 21]
+          :reflecting-mist       [739 586 48 21]
+          :blessed-orb           [704 341 48 21]}}

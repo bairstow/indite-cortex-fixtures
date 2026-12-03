@@ -7,11 +7,14 @@
 ;; catalogue counts, the Regal Orb's 485 among them; the stash search dimmed the Chaos,
 ;; Divine and Fracturing boxes there, so they read 0, as empty ones do. :general is the
 ;; owner's other currency tab of 2026-12-02 (craft C8a), every box lit, its counts
-;; confirmed by the owner (its Orb of Augmentation box is empty).
+;; confirmed by the owner (its Orb of Augmentation box is empty). The 15 currencies
+;; added at craft C8b (2026-12-03): :general as the owner gave them, the older frames
+;; as their pixels show (0 where empty or dimmed by the search).
 {:frame "validation/craft/frames/currency-tab-330.png"
  :counts {:orb-of-transmutation 1153 :orb-of-alteration 456 :orb-of-augmentation 410 :regal-orb 20
           :orb-of-annulment 6 :exalted-orb 35 :orb-of-alchemy 368 :orb-of-scouring 73
-          :chaos-orb 162 :divine-orb 2 :fracturing-orb 0}
+          :chaos-orb 162 :divine-orb 2 :fracturing-orb 0
+          :blacksmiths-whetstone 259 :armourers-scrap 230 :glassblowers-bauble 18 :gemcutters-prism 62 :sacred-orb 2 :jewellers-orb 1096 :orb-of-fusing 886 :chromatic-orb 92 :instilling-orb 19 :enkindling-orb 48 :ancient-orb 9 :orb-of-chance 48 :vaal-orb 137 :reflecting-mist 0 :blessed-orb 14}
  :bands [{:rect [83 342 48 21] :value 1153} {:rect [160 342 48 21] :value 456}
          {:rect [238 341 48 21] :value 410} {:rect [236 419 48 21] :value 20}
          {:rect [376 421 48 21] :value 6} {:rect [450 419 48 21] :value 35}
@@ -30,8 +33,10 @@
  :live {:frame "validation/craft/frames/currency-tab-20261201.png"
         :counts {:orb-of-transmutation 557 :orb-of-alteration 1834 :orb-of-augmentation 1112 :regal-orb 485
                  :orb-of-annulment 16 :exalted-orb 197 :orb-of-alchemy 3090 :orb-of-scouring 524
-                 :chaos-orb 0 :divine-orb 0 :fracturing-orb 0}}
+                 :chaos-orb 0 :divine-orb 0 :fracturing-orb 0
+                 :blacksmiths-whetstone 0 :armourers-scrap 0 :glassblowers-bauble 0 :gemcutters-prism 0 :sacred-orb 0 :jewellers-orb 0 :orb-of-fusing 0 :chromatic-orb 0 :instilling-orb 0 :enkindling-orb 0 :ancient-orb 0 :orb-of-chance 0 :vaal-orb 0 :reflecting-mist 0 :blessed-orb 0}}
  :general {:frame "validation/craft/frames/currency-tab-general-20261202.png"
            :counts {:orb-of-transmutation 120 :orb-of-alteration 373 :orb-of-augmentation 0 :regal-orb 35
                     :orb-of-annulment 21 :exalted-orb 107 :orb-of-alchemy 548 :orb-of-scouring 191
-                    :chaos-orb 1696 :divine-orb 54 :fracturing-orb 3}}}
+                    :chaos-orb 1696 :divine-orb 54 :fracturing-orb 3
+                    :blacksmiths-whetstone 1328 :armourers-scrap 523 :glassblowers-bauble 82 :gemcutters-prism 30 :sacred-orb 7 :jewellers-orb 4976 :orb-of-fusing 1812 :chromatic-orb 237 :instilling-orb 136 :enkindling-orb 165 :ancient-orb 34 :orb-of-chance 165 :vaal-orb 342 :reflecting-mist 1 :blessed-orb 81}}}
