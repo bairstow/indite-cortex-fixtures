@@ -1,0 +1,119 @@
+{:package/name "fossil-tab-overview",
+ :package/game :poe,
+ :package/note
+ "mark up of all relevant and interactive regions within the fossil (delve) league tab",
+ :package/version 1,
+ :package/from nil,
+ :annotations
+ [{:annotation/kind :region,
+   :annotation/rect [148 294 61 62],
+   :annotation/label "jagged-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [236 294 62 62],
+   :annotation/label "dense-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [324 295 63 61],
+   :annotation/label "frigid-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [413 295 62 61],
+   :annotation/label "aberrant-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [502 295 61 61],
+   :annotation/label "scorched-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [590 295 63 61],
+   :annotation/label "metallic-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [679 294 61 62],
+   :annotation/label "pristine-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [60 384 61 60],
+   :annotation/label "bound-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [148 383 62 61],
+   :annotation/label "corroded-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [236 383 62 61],
+   :annotation/label "opulent-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [325 384 62 60],
+   :annotation/label "prismatic-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [413 383 62 62],
+   :annotation/label "deft-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [502 384 61 60],
+   :annotation/label "aetheric-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [591 384 61 60],
+   :annotation/label "lucent-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [678 383 63 61],
+   :annotation/label "serrated-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [767 383 61 60],
+   :annotation/label "shuddering-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [102 471 62 62],
+   :annotation/label "tangled-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [191 472 62 60],
+   :annotation/label "bloodstained-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [325 472 61 61],
+   :annotation/label "gilded-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [413 471 63 62],
+   :annotation/label "fundamental-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [501 472 62 61],
+   :annotation/label "sanctified-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [634 471 62 62],
+   :annotation/label "hollow-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [723 472 62 60],
+   :annotation/label "fractured-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [146 559 64 61],
+   :annotation/label "glyphic-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [678 559 62 61],
+   :annotation/label "faceted-fossil"}
+  {:annotation/kind :region,
+   :annotation/rect [314 587 112 228],
+   :annotation/label "target-item-craft-slot",
+   :annotation/note
+   "eligible items land here when ctrl click from inventory with this tab open and this slot empty."}
+  {:annotation/kind :region,
+   :annotation/rect [462 587 112 229],
+   :annotation/label "resonator-preparation-slot",
+   :annotation/note
+   "resonators and fossils can be combined here to turn them into an item that can be applied to the target crafting item."}
+  {:annotation/kind :region,
+   :annotation/rect [224 898 64 61],
+   :annotation/label "primitive-chaotic-resonator",
+   :annotation/note
+   "1x1 item combines with a single fossil to form a crafting resource."}
+  {:annotation/kind :region,
+   :annotation/rect [314 877 63 112],
+   :annotation/label "potent-chaotic-resonator",
+   :annotation/note
+   "1x2 item that combines with two fossils to form a crafting resource"}
+  {:annotation/kind :region,
+   :annotation/rect [403 875 115 114],
+   :annotation/label "powerful-chaotic-resonator",
+   :annotation/note
+   "2x2 item that combines with three fossils to form a crafting resource"}
+  {:annotation/kind :region,
+   :annotation/rect [544 875 116 113],
+   :annotation/label "prime-chaotic-resonator",
+   :annotation/note
+   "2x2 item that combines with four fossils to form a crafting resource"}],
+ :capture/at #inst "2026-12-04T01:14:09.116-00:00",
+ :capture/monitor
+ {:index 1,
+  :name "\\\\.\\DISPLAY2",
+  :origin [0 0],
+  :size [3440 1440],
+  :scale 1.0}}

@@ -1,0 +1,20 @@
+{:manifest/set :fossil-tab-overview,
+ :manifest/source
+ "Owner annotation package poe/fossil-tab-overview v1, captured 2026-12-04T01:14:09.116Z",
+ :manifest/note
+ "mark up of all relevant and interactive regions within the fossil (delve) league tab",
+ :manifest/roles
+ {:frame/annotated "The capture with the redactions applied (PNG).",
+  :overlay/render
+  "The frame with every annotation drawn and labelled (PNG).",
+  :annotation/data
+  "The annotations as EDN: kind, label, note, rect or point, crop path and verify result.",
+  :template/crop
+  "A template annotation's pixels cut from the redacted frame (PNG).",
+  :readme/agent
+  "A table of the annotations for an agent session to read."},
+ :manifest/files
+ [{:file "annotations.edn", :role :annotation/data}
+  {:file "frame.png", :role :frame/annotated}
+  {:file "overlay.png", :role :overlay/render}
+  {:file "README.md", :role :readme/agent}]}
