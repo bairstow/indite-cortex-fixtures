@@ -1,0 +1,19 @@
+{:manifest/set :primitive-resonator-slot,
+ :manifest/source
+ "Owner annotation package poe/primitive-resonator-slot v1, captured 2026-12-04T12:03:20.053Z",
+ :manifest/note "",
+ :manifest/roles
+ {:frame/annotated "The capture with the redactions applied (PNG).",
+  :overlay/render
+  "The frame with every annotation drawn and labelled (PNG).",
+  :annotation/data
+  "The annotations as EDN: kind, label, note, rect or point, crop path and verify result.",
+  :template/crop
+  "A template annotation's pixels cut from the redacted frame (PNG).",
+  :readme/agent
+  "A table of the annotations for an agent session to read."},
+ :manifest/files
+ [{:file "annotations.edn", :role :annotation/data}
+  {:file "frame.png", :role :frame/annotated}
+  {:file "overlay.png", :role :overlay/render}
+  {:file "README.md", :role :readme/agent}]}

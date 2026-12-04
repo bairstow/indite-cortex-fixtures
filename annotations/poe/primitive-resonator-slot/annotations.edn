@@ -1,0 +1,18 @@
+{:package/name "primitive-resonator-slot",
+ :package/game :poe,
+ :package/note "",
+ :package/version 1,
+ :package/from nil,
+ :annotations
+ [{:annotation/kind :point,
+   :annotation/point [516 700],
+   :annotation/label "primitive-slot",
+   :annotation/note
+   "slot location for a primitive chaotic resonator"}],
+ :capture/at #inst "2026-12-04T12:03:20.053-00:00",
+ :capture/monitor
+ {:index 1,
+  :name "\\\\.\\DISPLAY2",
+  :origin [0 0],
+  :size [3440 1440],
+  :scale 1.0}}
