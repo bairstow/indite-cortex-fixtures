@@ -1,0 +1,22 @@
+{:package/name "powerful-resonator-slots",
+ :package/game :poe,
+ :package/note "powerful chaotic resonator slot locations",
+ :package/version 1,
+ :package/from nil,
+ :annotations
+ [{:annotation/kind :point,
+   :annotation/point [487 672],
+   :annotation/label "powerful-slot-1"}
+  {:annotation/kind :point,
+   :annotation/point [545 671],
+   :annotation/label "powerful-slot-2"}
+  {:annotation/kind :point,
+   :annotation/point [544 728],
+   :annotation/label "powerful-slot-3"}],
+ :capture/at #inst "2026-12-04T12:06:19.284-00:00",
+ :capture/monitor
+ {:index 1,
+  :name "\\\\.\\DISPLAY2",
+  :origin [0 0],
+  :size [3440 1440],
+  :scale 1.0}}

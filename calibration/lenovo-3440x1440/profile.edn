@@ -400,8 +400,17 @@
  ;; annotations/poe/fossil-tab-overview v1 (captured 2026-12-04, 3440x1440): :slot is
  ;; target-item-craft-slot, :prep resonator-preparation-slot, and each box the
  ;; fossil's or resonator's region, keyed by its label (the catalogue id).
+ ;; :sockets (v2 craft F2b, docs/plans/2026-12-04-craft-f2b-resonator-sockets.md
+ ;; decision 1): each resonator's sockets while it sits in the preparation slot, in
+ ;; socket order, from the owner's packages annotations/poe/primitive-resonator-slot,
+ ;; potent-resonator-slots and powerful-resonator-slots v1 (captured 2026-12-04):
+ ;; a 24x24 box centred on each socket's point, inside the socket's ~26 px ring.
+ ;; No Prime: none was at hand to place.
   :fossil {:slot  [314 587 112 228]
            :prep  [462 587 112 229]
+           :sockets {:primitive-chaotic-resonator [[504 688 24 24]]
+                     :potent-chaotic-resonator    [[504 659 24 24] [504 717 24 24]]
+                     :powerful-chaotic-resonator  [[475 660 24 24] [533 659 24 24] [532 716 24 24]]}
            :items {:aberrant-fossil             [413 295 62 61]
                    :aetheric-fossil             [502 384 61 60]
                    :bloodstained-fossil         [191 472 62 60]
