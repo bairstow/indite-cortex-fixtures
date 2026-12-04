@@ -394,7 +394,43 @@
                     :essence-of-delirium            [773 921 50 50]
                     :essence-of-horror              [774 853 50 50]
                     :essence-of-hysteria            [775 985 50 50]
-                    :essence-of-insanity            [775 787 50 50]}}}
+                    :essence-of-insanity            [775 787 50 50]}}
+ ;; The :fossil station (v2 craft F2, docs/plans/2026-12-04-craft-f2-fossil-station.md
+ ;; decision 1): transcribed from the owner's annotation package
+ ;; annotations/poe/fossil-tab-overview v1 (captured 2026-12-04, 3440x1440): :slot is
+ ;; target-item-craft-slot, :prep resonator-preparation-slot, and each box the
+ ;; fossil's or resonator's region, keyed by its label (the catalogue id).
+  :fossil {:slot  [314 587 112 228]
+           :prep  [462 587 112 229]
+           :items {:aberrant-fossil             [413 295 62 61]
+                   :aetheric-fossil             [502 384 61 60]
+                   :bloodstained-fossil         [191 472 62 60]
+                   :bound-fossil                [60 384 61 60]
+                   :corroded-fossil             [148 383 62 61]
+                   :deft-fossil                 [413 383 62 62]
+                   :dense-fossil                [236 294 62 62]
+                   :faceted-fossil              [678 559 62 61]
+                   :fractured-fossil            [723 472 62 60]
+                   :frigid-fossil               [324 295 63 61]
+                   :fundamental-fossil          [413 471 63 62]
+                   :gilded-fossil               [325 472 61 61]
+                   :glyphic-fossil              [146 559 64 61]
+                   :hollow-fossil               [634 471 62 62]
+                   :jagged-fossil               [148 294 61 62]
+                   :lucent-fossil               [591 384 61 60]
+                   :metallic-fossil             [590 295 63 61]
+                   :opulent-fossil              [236 383 62 61]
+                   :potent-chaotic-resonator    [314 877 63 112]
+                   :powerful-chaotic-resonator  [403 875 115 114]
+                   :prime-chaotic-resonator     [544 875 116 113]
+                   :primitive-chaotic-resonator [224 898 64 61]
+                   :prismatic-fossil            [325 384 62 60]
+                   :pristine-fossil             [679 294 61 62]
+                   :sanctified-fossil           [501 472 62 61]
+                   :scorched-fossil             [502 295 61 61]
+                   :serrated-fossil             [678 383 63 61]
+                   :shuddering-fossil           [767 383 61 60]
+                   :tangled-fossil              [102 471 62 62]}}}
 
  ;; v1 window.clj click-position data for this monitor.
  :click-profile
