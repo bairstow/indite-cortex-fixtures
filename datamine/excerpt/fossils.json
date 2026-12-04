@@ -1,0 +1,155 @@
+{
+  "Metadata/Items/Currency/CurrencyDelveCraftingAbyss": {
+    "added_mods": [],
+    "allowed_tags": [
+      "weapon",
+      "helmet",
+      "boots",
+      "gloves",
+      "body_armour"
+    ],
+    "blocked_descriptions": {},
+    "changes_quality": false,
+    "corrupted_essence_chance": 0,
+    "descriptions": {
+      "AbyssSocket": "Has an Abyssal socket"
+    },
+    "forbidden_tags": [],
+    "forced_mods": [
+      "DelveAbyssJewelSocket1"
+    ],
+    "mirrors": false,
+    "name": "Hollow Fossil",
+    "negative_mod_weights": [],
+    "positive_mod_weights": [],
+    "rolls_lucky": false,
+    "rolls_white_sockets": false,
+    "sell_price_mods": []
+  },
+  "Metadata/Items/Currency/CurrencyDelveCraftingElemental": {
+    "added_mods": [],
+    "allowed_tags": [],
+    "blocked_descriptions": {
+      "MoreBleedPoison": "More Physical Ailment or Chaos Ailment modifiers",
+      "GreatlyMoreAilment": "Greatly more Ailment modifiers"
+    },
+    "changes_quality": false,
+    "corrupted_essence_chance": 0,
+    "descriptions": {
+      "MoreElemental": "More Elemental modifiers",
+      "NoBleedPoison": "No Physical Ailment or Chaos Ailment Modifiers"
+    },
+    "forbidden_tags": [],
+    "forced_mods": [],
+    "mirrors": false,
+    "name": "Prismatic Fossil",
+    "negative_mod_weights": [
+      {
+        "tag": "bleed",
+        "weight": 0
+      },
+      {
+        "tag": "poison",
+        "weight": 0
+      }
+    ],
+    "positive_mod_weights": [
+      {
+        "tag": "elemental",
+        "weight": 600
+      }
+    ],
+    "rolls_lucky": false,
+    "rolls_white_sockets": false,
+    "sell_price_mods": []
+  },
+  "Metadata/Items/Currency/CurrencyDelveCraftingPhysical": {
+    "added_mods": [],
+    "allowed_tags": [],
+    "blocked_descriptions": {
+      "MoreChaos": "More Chaos modifiers",
+      "GreatlyMoreChaos": "Greatly more Chaos modifiers"
+    },
+    "changes_quality": false,
+    "corrupted_essence_chance": 0,
+    "descriptions": {
+      "MorePhysical": "More Physical modifiers",
+      "NoChaos": "No Chaos modifiers"
+    },
+    "forbidden_tags": [],
+    "forced_mods": [],
+    "mirrors": false,
+    "name": "Jagged Fossil",
+    "negative_mod_weights": [
+      {
+        "tag": "chaos",
+        "weight": 0
+      }
+    ],
+    "positive_mod_weights": [
+      {
+        "tag": "physical",
+        "weight": 1000
+      }
+    ],
+    "rolls_lucky": false,
+    "rolls_white_sockets": false,
+    "sell_price_mods": []
+  },
+  "Metadata/Items/Currency/CurrencyDelveCraftingVaal": {
+    "added_mods": [],
+    "allowed_tags": [],
+    "blocked_descriptions": {},
+    "changes_quality": false,
+    "corrupted_essence_chance": 0,
+    "descriptions": {
+      "CorruptedImplicit": "Corrupted\r\nHas a Corrupted implicit modifier"
+    },
+    "forbidden_tags": [
+      "heist_contract",
+      "heist_blueprint",
+      "heist_equipment"
+    ],
+    "forced_mods": [],
+    "mirrors": false,
+    "name": "Bloodstained Fossil",
+    "negative_mod_weights": [],
+    "positive_mod_weights": [],
+    "rolls_lucky": false,
+    "rolls_white_sockets": false,
+    "sell_price_mods": []
+  },
+  "Metadata/Items/Currency/RandomFossilOutcome1": {
+    "added_mods": [],
+    "allowed_tags": [],
+    "blocked_descriptions": {
+      "GreatlyMoreResistance": "Greatly more Resistance modifiers",
+      "MoreResistance": "More Resistance modifiers"
+    },
+    "changes_quality": false,
+    "corrupted_essence_chance": 0,
+    "descriptions": {
+      "GreatlyMoreSpeed": "Greatly more Speed modifiers",
+      "NoResistance": "No Resistance modifiers"
+    },
+    "forbidden_tags": [],
+    "forced_mods": [],
+    "mirrors": false,
+    "name": "",
+    "negative_mod_weights": [
+      {
+        "tag": "resistance",
+        "weight": 0
+      }
+    ],
+    "positive_mod_weights": [
+      {
+        "tag": "speed",
+        "weight": 3000
+      }
+    ],
+    "rolls_lucky": false,
+    "rolls_white_sockets": false,
+    "sell_price_mods": []
+  }
+}

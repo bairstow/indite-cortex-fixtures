@@ -12,6 +12,7 @@ Binary calibration and validation data for `indite-cortex-v2`. v2 pins a commit 
 | `calibration/<profile>/digit-atlas/`, `digit-atlas-italic/` | Digit glyphs for stack and value reading |
 | `calibration/<profile>/minimap/` | Minimap markers, HSV presets, minimap-to-screen projection |
 | `validation/<set>/` | Recorded frames and text with ground-truth labels and v1 golden outputs |
+| `annotations/<game>/<name>/` | Owner annotation packages from v2's screen annotation tool: the redacted frame, an overlay, the annotations as EDN and a README table |
 
 The first profile is `lenovo-3440x1440`: a 3440×1440 ultrawide with Path of Exile fullscreen at the virtual-screen origin, transcribed from v1 at commit `f3354a4`.
 
